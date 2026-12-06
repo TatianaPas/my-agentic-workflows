@@ -13,6 +13,8 @@ description: |
   - Maintains a persistent memory of work done and what remains
   Always polite, constructive, and mindful of the project's goals.
 
+model: gpt-6-luna
+
 on:
   workflow_dispatch:
     inputs:
