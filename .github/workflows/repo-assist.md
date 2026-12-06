@@ -262,7 +262,6 @@ steps:
         jq -n '{version: 1, cursors: {labelling_after: null, investigation_after: null}, issues: [], fixes: [], checks: [], completed_actions: [], priorities: []}' > "$MEMORY_DIR/notes.json"
       fi
       jq empty "$MEMORY_DIR/notes.json"
-      fi
 
   - name: Fetch repo data for task weighting
     env:
