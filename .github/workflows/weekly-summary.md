@@ -7,6 +7,7 @@ permissions:
   issues: read
   pull-requests: read
 engine: copilot
+model: gpt-4.1
 timeout-minutes: 10
 tools:
   bash: false
@@ -16,7 +17,7 @@ tools:
     min-integrity: none
 safe-outputs:
   create-issue:
-    title-prefix: "[weekly-summary] "
+    title-prefix: '[weekly-summary] '
     max: 1
 ---
 
